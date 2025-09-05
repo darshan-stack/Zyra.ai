@@ -78,11 +78,11 @@ export default function LandingPage() {
     "Fast Delivery You Can Trust",
   ]
 
-  const partnerLogos = [
-    { src: "/amazon-logo.svg", alt: "Amazon" },
-    { src: "/walmart-logo.svg", alt: "Walmart" },
-    { src: "/flipkart-logo.svg", alt: "Flipkart" },
-    { src: "/meesho-logo.svg", alt: "Meesho" },
+  const partnerCompanies = [
+    "Amazon",
+    "Walmart",
+    "Flipkart",
+    "Meesho"
   ]
 
   const navTabs = [
@@ -196,7 +196,7 @@ export default function LandingPage() {
             className="mt-16 mb-8"
           >
             <h2 className="text-2xl md:text-3xl font-bold text-white mb-8 text-center">Partnership with</h2>
-            <FloatingLogos logos={partnerLogos} className="h-16" />
+            <FloatingLogos companies={partnerCompanies} className="mt-8" />
           </motion.div>
 
           {/* Single typewriter now handles all phrases in sequence */}
